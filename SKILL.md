@@ -69,6 +69,12 @@ Never start a final render until the package establishes: scene beat, exact char
 - Do not install a model, plugin, extension, or repository merely because it claims video generation. Inspect origin, license, dependencies, active maintenance, hardware requirements, and security signals first. Obtain user authorization immediately before downloading or installing a new runtime.
 - Never claim a reference image has become a mesh, a rig, or an animated clip until the corresponding local file exists and has been inspected.
 
+## Scene asset and audio manifest — mandatory
+
+Maintain an authoritative scene manifest with one row per source asset: stable ID, scene/unit, asset type, exact filename, local path, destination folder, and status. Keep the script beat, approved visual references, dialogue, music, ambience, and SFX linked to that unit. A ZIP is a backup only; retain individual source files in the scene package.
+
+Before a render, check the manifest against the shot card and select only the approved assets and timed audio cues required by that unit. Record exact selected filenames and confirm they are actually linked in the render project. After copying or uploading, inspect the destination and mark an item complete only when its exact filename is present. Record missing, failed, or misfiled items plainly; never infer success from a click or package archive. Stop if a required approved asset or audio source is unavailable rather than substituting or inventing one.
+
 ## Delivery
 
 A final local 3D shot must include the editable scene file, linked asset manifest, render settings, image sequence or lossless master, encoded review file, audio references, and a review decision. Archive these with the script and canon so the project is reproducible without Google Flow.
